@@ -12,7 +12,7 @@ The source code supporting the findings of this study is available in this repos
 
 The datasets used and analyzed during the current study are available from the corresponding author upon reasonable request. Requests for access should be directed to lijiaqi@ustl.edu.cn.
 
-The related dataset repository is available at: https://github.com/ABC-bi/Building-Damage-Segmentation-Dataset
+The related dataset repository is available at: https://github.com/ABC-bi/Building-Damage-Segmentation-Datase
 
 ## License
 
